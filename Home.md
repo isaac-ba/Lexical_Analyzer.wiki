@@ -1,1 +1,1 @@
-Welcome to the Lexical_Analyzer wiki!
+![DFA ](http://picasso.cs.qc.cuny.edu/cs316/DFA-VM.svg)
