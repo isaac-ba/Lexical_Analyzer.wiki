@@ -1,1 +1,1 @@
-![DFA ](http://picasso.cs.qc.cuny.edu/cs316/DFA-VM.svg)
+df;lf;lfvf
